@@ -1,0 +1,6 @@
+streamlit
+python-dotenv
+cloudinary
+pymongo
+bcrypt
+pytz
